@@ -1,7 +1,7 @@
-# ⚔️ Week 33 Homework
+# ⚔️ Week 33 Deployment Log  
 ## *Forging Infrastructure. Commanding the Cloud.*
 
-📅 **Date:** April 27  
+📅 **Date:** April 21  
 
 ---
 
@@ -22,9 +22,9 @@ All systems deployed, validated, and operational.
 
 ## ⚙️ Phase I: API Gateway (ClickOps Deployment)
 
-Gateway deployed using AWS Console:
+Two gateways deployed using AWS Console:
 
-
+- **HTTP API**
 - **REST API**
 
 Each gateway is integrated with a Lambda function returning structured output.
@@ -59,7 +59,7 @@ Infrastructure rebuilt and extended using Terraform.
 
 ### 🔗 Endpoint Access
 
-
+- HTTP Endpoint (Terraform Output)
 - REST Endpoint (Terraform Output)
 
 Both endpoints verified operational.
