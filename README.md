@@ -125,3 +125,6 @@ If you cannot explain your infrastructure, you do not control it.
 ✅ Mission Complete  
 ⚔️ Systems Operational  
 ☁️ Cloud Controlled  
+
+(First Commit = REST API
+Second Commit = HTTP API)
